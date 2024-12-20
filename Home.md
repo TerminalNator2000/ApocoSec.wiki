@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/b6c58b3c-072a-446f-b5ac-e405051adeac)
+
+![image](https://github.com/user-attachments/assets/187023be-2997-4d20-89e6-d4e9c17b6468)
+
 
 # ApocoSec Roadmap: Building the Ultimate Cybersecurity Platform
 
